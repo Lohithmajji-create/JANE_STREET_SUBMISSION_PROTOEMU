@@ -1,0 +1,11 @@
+
+# PPE-ASIC Assembler Dependencies
+
+# Testing framework
+pytest>=8.0
+
+# Code quality and linting
+ruff>=0.9
+
+# JSON schema validation
+jsonschema>=4.23
